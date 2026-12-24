@@ -5,7 +5,7 @@
 ### 🕹️ What I work on
 - **Game ports**: DOS, Amiga, PS1, PS2, Mega Drive, arcade, Amstrad CPC and Commodore 16 games brought to Windows 11
 - **Reverse engineering**: Ghidra tooling for retro consoles and computers
-- **Emulation**: browser emulators that stream games instead of copying them
+- **Emulation**: browser-based emulators for retro systems
 - **Homelab**: Proxmox, self-hosted dashboards and services
 - **AI-assisted coding**: I build with AI coding agents (Claude and others) as part of my workflow, and I review, test and direct everything they write
 
