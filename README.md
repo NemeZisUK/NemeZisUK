@@ -7,6 +7,7 @@
 - **Reverse engineering**: Ghidra tooling for retro consoles and computers
 - **Emulation**: browser emulators that stream games instead of copying them
 - **Homelab**: Proxmox, self-hosted dashboards and services
+- **AI-assisted coding**: I build with AI coding agents (Claude and others) as part of my workflow, and I review, test and direct everything they write
 
 ### 📍 Elsewhere
 - YouTube: [@NemeZisUK](https://www.youtube.com/@NemeZisUK)
