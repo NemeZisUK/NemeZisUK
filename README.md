@@ -1,6 +1,6 @@
 ﻿# Hi, I'm NemeZisUK 👋
 
-**Old games · new homes.** I port retro games to modern Windows PCs under the **Six Towns Ports** name, with every game read from your own disc or ROM and improved beyond the original (higher resolution, widescreen, smoother frame rates, modern controls).
+**Old games · new homes.** I port retro games to modern Windows PCs, with every game read from your own disc or ROM and improved beyond the original (higher resolution, widescreen, smoother frame rates, modern controls).
 
 ### 🕹️ What I work on
 - **Game ports**: DOS, Amiga, PS1, PS2, Mega Drive, arcade, Amstrad CPC and Commodore 16 games brought to Windows 11
